@@ -138,19 +138,6 @@ Projetos de estudo utilizando Python para automação de tarefas e integração 
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=maurobaiotto&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maurobaiotto&layout=compact&langs_count=8">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=maurobaiotto">
-</p>
-
----
-
 ## 🎓 Formação
 
 **Bacharelado em Informática**  
